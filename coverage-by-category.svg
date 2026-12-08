@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="586" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="980" height="586" fill="white"/>
+<text x="20" y="28" font-size="17" font-weight="bold">E2E coverage of features by category</text>
+<rect x="20" y="42" width="14" height="14" fill="#66bb6a"/><text x="40" y="54">Backend + UI e2e</text>
+<rect x="190" y="42" width="14" height="14" fill="#42a5f5"/><text x="210" y="54">Backend e2e only</text>
+<rect x="360" y="42" width="14" height="14" fill="#ffa726"/><text x="380" y="54">UI e2e only</text>
+<rect x="530" y="42" width="14" height="14" fill="#ef5350"/><text x="550" y="54">None</text>
+<text x="320" y="97" text-anchor="end">Platform &amp; Administration</text>
+<rect x="330" y="80" width="134" height="24" fill="#66bb6a"/><text x="397" y="97" text-anchor="middle" fill="white" font-weight="bold">3</text>
+<rect x="466" y="80" width="43" height="24" fill="#42a5f5"/><text x="488" y="97" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<rect x="512" y="80" width="180" height="24" fill="#ffa726"/><text x="601" y="97" text-anchor="middle" fill="white" font-weight="bold">4</text>
+<rect x="693" y="80" width="89" height="24" fill="#ef5350"/><text x="737" y="97" text-anchor="middle" fill="white" font-weight="bold">2</text>
+<text x="320" y="131" text-anchor="end">Authentication &amp; Identity</text>
+<rect x="330" y="114" width="452" height="24" fill="#66bb6a"/><text x="556" y="131" text-anchor="middle" fill="white" font-weight="bold">10</text>
+<rect x="784" y="114" width="89" height="24" fill="#42a5f5"/><text x="828" y="131" text-anchor="middle" fill="white" font-weight="bold">2</text>
+<rect x="875" y="114" width="43" height="24" fill="#ffa726"/><text x="896" y="131" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="165" text-anchor="end">Authorization &amp; Access Control</text>
+<rect x="330" y="148" width="180" height="24" fill="#66bb6a"/><text x="420" y="165" text-anchor="middle" fill="white" font-weight="bold">4</text>
+<rect x="512" y="148" width="43" height="24" fill="#42a5f5"/><text x="533" y="165" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="199" text-anchor="end">Multi-cluster Management</text>
+<rect x="330" y="182" width="270" height="24" fill="#66bb6a"/><text x="465" y="199" text-anchor="middle" fill="white" font-weight="bold">6</text>
+<rect x="602" y="182" width="43" height="24" fill="#42a5f5"/><text x="624" y="199" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="233" text-anchor="end">Cluster Provisioning</text>
+<rect x="330" y="216" width="316" height="24" fill="#66bb6a"/><text x="488" y="233" text-anchor="middle" fill="white" font-weight="bold">7</text>
+<rect x="648" y="216" width="89" height="24" fill="#42a5f5"/><text x="692" y="233" text-anchor="middle" fill="white" font-weight="bold">2</text>
+<rect x="738" y="216" width="43" height="24" fill="#ef5350"/><text x="760" y="233" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="267" text-anchor="end">Cluster Day-2 Operations</text>
+<rect x="330" y="250" width="43" height="24" fill="#66bb6a"/><text x="352" y="267" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<rect x="375" y="250" width="225" height="24" fill="#42a5f5"/><text x="488" y="267" text-anchor="middle" fill="white" font-weight="bold">5</text>
+<text x="320" y="301" text-anchor="end">Cluster Explorer &amp; Kubernetes Resources</text>
+<rect x="330" y="284" width="270" height="24" fill="#66bb6a"/><text x="465" y="301" text-anchor="middle" fill="white" font-weight="bold">6</text>
+<rect x="602" y="284" width="43" height="24" fill="#ffa726"/><text x="624" y="301" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="335" text-anchor="end">Projects, Namespaces &amp; Quotas</text>
+<rect x="330" y="318" width="134" height="24" fill="#66bb6a"/><text x="397" y="335" text-anchor="middle" fill="white" font-weight="bold">3</text>
+<rect x="466" y="318" width="43" height="24" fill="#42a5f5"/><text x="488" y="335" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="369" text-anchor="end">Apps, Charts &amp; Extensions</text>
+<rect x="330" y="352" width="134" height="24" fill="#66bb6a"/><text x="397" y="369" text-anchor="middle" fill="white" font-weight="bold">3</text>
+<rect x="466" y="352" width="43" height="24" fill="#42a5f5"/><text x="488" y="369" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="403" text-anchor="end">Continuous Delivery (Fleet)</text>
+<rect x="330" y="386" width="180" height="24" fill="#66bb6a"/><text x="420" y="403" text-anchor="middle" fill="white" font-weight="bold">4</text>
+<text x="320" y="437" text-anchor="end">Observability &amp; Security Add-ons</text>
+<rect x="330" y="420" width="270" height="24" fill="#66bb6a"/><text x="465" y="437" text-anchor="middle" fill="white" font-weight="bold">6</text>
+<rect x="602" y="420" width="43" height="24" fill="#42a5f5"/><text x="624" y="437" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<rect x="648" y="420" width="43" height="24" fill="#ffa726"/><text x="669" y="437" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<text x="320" y="471" text-anchor="end">APIs &amp; Developer Interfaces</text>
+<rect x="330" y="454" width="134" height="24" fill="#66bb6a"/><text x="397" y="471" text-anchor="middle" fill="white" font-weight="bold">3</text>
+<rect x="466" y="454" width="180" height="24" fill="#42a5f5"/><text x="556" y="471" text-anchor="middle" fill="white" font-weight="bold">4</text>
+<text x="320" y="505" text-anchor="end">Prime &amp; Enterprise</text>
+<rect x="330" y="488" width="43" height="24" fill="#66bb6a"/><text x="352" y="505" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<rect x="375" y="488" width="43" height="24" fill="#42a5f5"/><text x="397" y="505" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<rect x="421" y="488" width="89" height="24" fill="#ef5350"/><text x="465" y="505" text-anchor="middle" fill="white" font-weight="bold">2</text>
+<text x="320" y="539" text-anchor="end">Install, Upgrade &amp; Distribution</text>
+<rect x="330" y="522" width="134" height="24" fill="#42a5f5"/><text x="397" y="539" text-anchor="middle" fill="white" font-weight="bold">3</text>
+<rect x="466" y="522" width="43" height="24" fill="#ef5350"/><text x="488" y="539" text-anchor="middle" fill="white" font-weight="bold">1</text>
+</svg>

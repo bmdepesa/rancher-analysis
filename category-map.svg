@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="830" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="900" height="830" fill="white"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#78909c"/></marker></defs>
+<text x="20" y="28" font-size="17" font-weight="bold">Category dependency map</text>
+<text x="20" y="46" fill="#555">Arrow: source category depends on target category (label = number of feature dependencies). Fill: green = all features have e2e, yellow = at least half, red = fewer.</text>
+<path d="M493,140 Q582,251 696,331" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="582" y="251" fill="#37474f" font-size="10">1</text>
+<path d="M504,127 Q508,154 522,142" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="508" y="154" fill="#37474f" font-size="10">1</text>
+<path d="M527,143 Q522,116 508,128" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="522" y="116" fill="#37474f" font-size="10">2</text>
+<path d="M642,213 Q647,177 627,172" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="647" y="177" fill="#37474f" font-size="10">1</text>
+<path d="M661,262 Q550,466 476,688" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="550" y="466" fill="#37474f" font-size="10">2</text>
+<path d="M708,328 Q679,241 618,178" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="679" y="241" fill="#37474f" font-size="10">2</text>
+<path d="M699,333 Q611,222 497,142" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="611" y="222" fill="#37474f" font-size="10">1</text>
+<path d="M742,455 Q762,422 742,389" fill="none" stroke="#78909c" stroke-width="4.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="762" y="422" fill="#37474f" font-size="10">6</text>
+<path d="M708,462 Q613,292 487,148" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="613" y="292" fill="#37474f" font-size="10">2</text>
+<path d="M708,578 Q730,557 716,519" fill="none" stroke="#78909c" stroke-width="4.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="730" y="557" fill="#37474f" font-size="10">6</text>
+<path d="M604,661 Q678,532 716,386" fill="none" stroke="#78909c" stroke-width="3.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="678" y="532" fill="#37474f" font-size="10">4</text>
+<path d="M527,697 Q513,685 508,712" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="513" y="685" fill="#37474f" font-size="10">1</text>
+<path d="M592,659 Q651,468 671,268" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="651" y="468" fill="#37474f" font-size="10">1</text>
+<path d="M213,353 Q448,373 682,353" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="448" y="373" fill="#37474f" font-size="10">2</text>
+<path d="M484,695 Q610,551 705,381" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="610" y="551" fill="#37474f" font-size="10">1</text>
+<path d="M474,691 Q584,487 659,265" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="584" y="487" fill="#37474f" font-size="10">1</text>
+<path d="M504,713 Q517,725 522,698" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="517" y="725" fill="#37474f" font-size="10">1</text>
+<path d="M363,670 Q542,539 696,376" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="542" y="539" fill="#37474f" font-size="10">1</text>
+<path d="M332,659 Q404,412 437,155" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="404" y="412" fill="#37474f" font-size="10">1</text>
+<path d="M265,593 Q485,499 688,369" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="485" y="499" fill="#37474f" font-size="10">2</text>
+<path d="M192,512 Q221,599 282,662" fill="none" stroke="#78909c" stroke-width="4.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="221" y="599" fill="#37474f" font-size="10">8</text>
+<path d="M207,339 Q375,270 526,165" fill="none" stroke="#78909c" stroke-width="3.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="375" y="270" fill="#37474f" font-size="10">4</text>
+<path d="M201,333 Q314,254 403,142" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="314" y="254" fill="#37474f" font-size="10">1</text>
+<path d="M265,219 Q339,195 396,136" fill="none" stroke="#78909c" stroke-width="2.0" opacity="0.7" marker-end="url(#a)"/>
+<text x="339" y="195" fill="#37474f" font-size="10">2</text>
+<path d="M215,265 Q195,418 215,571" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="195" y="418" fill="#37474f" font-size="10">1</text>
+<path d="M373,143 Q387,155 392,128" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="387" y="155" fill="#37474f" font-size="10">1</text>
+<path d="M369,164 Q520,269 688,338" fill="none" stroke="#78909c" stroke-width="1.5" opacity="0.7" marker-end="url(#a)"/>
+<text x="520" y="269" fill="#37474f" font-size="10">1</text>
+<rect x="388" y="90" width="124" height="60" rx="8" fill="#fff9c4" stroke="#455a64"/>
+<text x="450" y="112" text-anchor="middle" font-weight="bold">Platform &amp;</text><text x="450" y="126" text-anchor="middle" font-weight="bold">Administration</text>
+<text x="450" y="142" text-anchor="middle" fill="#444">10 features · 8 w/ e2e</text>
+<rect x="518" y="120" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="580" y="142" text-anchor="middle" font-weight="bold">Authentication &amp;</text><text x="580" y="156" text-anchor="middle" font-weight="bold">Identity</text>
+<text x="580" y="172" text-anchor="middle" fill="#444">13 features · 13 w/ e2e</text>
+<rect x="623" y="203" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="685" y="225" text-anchor="middle" font-weight="bold">Authorization &amp;</text><text x="685" y="239" text-anchor="middle" font-weight="bold">Access Control</text>
+<text x="685" y="255" text-anchor="middle" fill="#444">5 features · 5 w/ e2e</text>
+<rect x="680" y="323" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="742" y="345" text-anchor="middle" font-weight="bold">Multi-cluster</text><text x="742" y="359" text-anchor="middle" font-weight="bold">Management</text>
+<text x="742" y="375" text-anchor="middle" fill="#444">7 features · 7 w/ e2e</text>
+<rect x="680" y="457" width="124" height="60" rx="8" fill="#fff9c4" stroke="#455a64"/>
+<text x="742" y="479" text-anchor="middle" font-weight="bold">Cluster</text><text x="742" y="493" text-anchor="middle" font-weight="bold">Provisioning</text>
+<text x="742" y="509" text-anchor="middle" fill="#444">10 features · 9 w/ e2e</text>
+<rect x="623" y="577" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="685" y="599" text-anchor="middle" font-weight="bold">Cluster Day-2</text><text x="685" y="613" text-anchor="middle" font-weight="bold">Operations</text>
+<text x="685" y="629" text-anchor="middle" fill="#444">6 features · 6 w/ e2e</text>
+<rect x="518" y="660" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="580" y="682" text-anchor="middle" font-weight="bold">Cluster Explorer</text><text x="580" y="696" text-anchor="middle" font-weight="bold">&amp; Kubernetes Resourc</text>
+<text x="580" y="712" text-anchor="middle" fill="#444">7 features · 7 w/ e2e</text>
+<rect x="388" y="690" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="450" y="712" text-anchor="middle" font-weight="bold">Projects,</text><text x="450" y="726" text-anchor="middle" font-weight="bold">Namespaces &amp; Quotas</text>
+<text x="450" y="742" text-anchor="middle" fill="#444">4 features · 4 w/ e2e</text>
+<rect x="258" y="660" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="320" y="682" text-anchor="middle" font-weight="bold">Apps, Charts &amp;</text><text x="320" y="696" text-anchor="middle" font-weight="bold">Extensions</text>
+<text x="320" y="712" text-anchor="middle" fill="#444">4 features · 4 w/ e2e</text>
+<rect x="153" y="577" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="215" y="599" text-anchor="middle" font-weight="bold">Continuous</text><text x="215" y="613" text-anchor="middle" font-weight="bold">Delivery (Fleet)</text>
+<text x="215" y="629" text-anchor="middle" fill="#444">4 features · 4 w/ e2e</text>
+<rect x="96" y="457" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="158" y="479" text-anchor="middle" font-weight="bold">Observability &amp;</text><text x="158" y="493" text-anchor="middle" font-weight="bold">Security Add-ons</text>
+<text x="158" y="509" text-anchor="middle" fill="#444">8 features · 8 w/ e2e</text>
+<rect x="96" y="323" width="124" height="60" rx="8" fill="#c8e6c9" stroke="#455a64"/>
+<text x="158" y="345" text-anchor="middle" font-weight="bold">APIs &amp; Developer</text><text x="158" y="359" text-anchor="middle" font-weight="bold">Interfaces</text>
+<text x="158" y="375" text-anchor="middle" fill="#444">7 features · 7 w/ e2e</text>
+<rect x="153" y="203" width="124" height="60" rx="8" fill="#fff9c4" stroke="#455a64"/>
+<text x="215" y="225" text-anchor="middle" font-weight="bold">Prime &amp;</text><text x="215" y="239" text-anchor="middle" font-weight="bold">Enterprise</text>
+<text x="215" y="255" text-anchor="middle" fill="#444">4 features · 2 w/ e2e</text>
+<rect x="258" y="120" width="124" height="60" rx="8" fill="#fff9c4" stroke="#455a64"/>
+<text x="320" y="142" text-anchor="middle" font-weight="bold">Install, Upgrade</text><text x="320" y="156" text-anchor="middle" font-weight="bold">&amp; Distribution</text>
+<text x="320" y="172" text-anchor="middle" fill="#444">4 features · 3 w/ e2e</text>
+</svg>
